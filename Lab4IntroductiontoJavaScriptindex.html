@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 4 Task</title>
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: darkblue;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: white;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>w
+
+    <h1>ICT Lab 4: JS Introduction</h1>
+    <p><b>Group Members:</b> Ahad Abid & Muhammad Irtiza</p>
+    <hr>
+
+    <h2>Task: Checking Grades</h2>
+    <p>Check the Console for the loop and if-else results!</p>
+    
+    <h2>Task: DOM Manipulation</h2>
+    <p id="demo">Original Text: Click the button to change me.</p>
+
+    <button onclick="myFunction()">Click Me</button>
+
+    <script>
+        // Task 1: Variables and Math
+        let marks = 80;
+        let bonus = 5;
+        let total = marks + bonus;
+        console.log("Total Marks: " + total);
+
+        // Task 2: If Else Condition
+        if (total >= 50) {
+            console.log("Status: You have Passed");
+        } else {
+            console.log("Status: You Failed");
+        }
+
+        // Task 3: For Loop
+        console.log("Printing numbers 1 to 5:");
+        for (let i = 1; i <= 5; i++) {
+            console.log(i);
+        }
+
+        // Task 4: Function to change text
+        function myFunction() {
+            // changing the text inside the p tag
+            document.getElementById("demo").innerHTML = "Hello! The text has changed successfully.";
+            
+            // showing an alert box
+            alert("Button was clicked!");
+            
+            // changing the color
+            document.getElementById("demo").style.color = "red";
+        }
+    </script>
+
+</body>
+</html>
